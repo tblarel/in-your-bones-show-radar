@@ -1,45 +1,38 @@
 InYourBones — NEW Bay Area Shows (short_term)
 =============================================
 
-Found 14 new show(s) since last run:
+Found 12 new show(s) since last run:
 
-- 2026-12-12 03:00 → 2026-12-13 03:00 — Olivia Rodrigo @ Oakland Arena (Oakland) [multi-night x2]
-    ▹ Olivia Rodrigo is a major pop sensation with a strong live reputation, making her shows a must-see.
+- 2026-12-31 04:00 → 2027-01-01 05:00 — Primus @ Fox Theater - Oakland (Oakland) [multi-night x2]
+    ▹ Primus is known for their unique sound and energetic performances, making their New Year's shows highly anticipated.
 
-- 2026-12-18 04:00 — Victoria Monét @ Bill Graham Civic Auditorium (San Francisco)
-    ▹ Victoria Monét is gaining traction in the R&B scene with her engaging performances.
+- 2027-01-13 03:00 → 2027-01-14 03:00 — CAKE @ Fox Theater - Oakland (Oakland) [multi-night x2]
+    ▹ Dogs In A Pile is gaining traction in the jam band scene, promising an engaging live performance.
 
-- 2026-12-08 04:00 — Gracie Abrams @ Oakland Arena (Oakland)
-    ▹ Gracie Abrams is an emerging indie pop artist with a compelling narrative and strong fan engagement.
+- 2027-01-01 05:00 — The Return of Jackie and Judy @ The Fillmore (San Francisco)
+    ▹ The Return of Jackie and Judy offers a nostalgic New Year's Eve experience at a historic venue.
 
-- 2026-12-20 03:30 — The Allman Betts Family Revival @ The Fillmore (San Francisco)
-    ▹ The Allman Betts Family Revival celebrates a legendary musical lineage, attracting fans of classic rock.
+- 2026-12-20 03:30 → 2026-12-21 03:30 — The Allman Betts Family Revival @ The Fillmore (San Francisco) [multi-night x2]
+    ▹ The Allman Betts Family Revival is a notable legacy act, appealing to fans of classic rock.
 
-- 2027-02-05 04:00 — Kenshi Yonezu @ Oakland Arena (Oakland)
-    ▹ E-40 is a West Coast hip-hop icon, making his show a significant event for fans of the genre.
+- 2026-12-19 04:00 — Elvin Bishop @ Uptown Theatre Napa (Napa)
+    ▹ Elvin Bishop's legacy in blues music makes his performance a must-see for genre enthusiasts.
 
-- 2027-01-13 03:00 → 2027-01-14 03:00 — CAKE @ Fox Theater - Oakland (Oakland) [multi-night x3]
-    ▹ CAKE's shows are known for their unique blend of rock and humor, appealing to a diverse audience.
+- 2027-02-07 03:30 — Grahame Lesh @ Bill Graham Civic Auditorium (San Francisco)
+    ▹ Grahame Lesh & Friends brings a unique twist to classic tunes, appealing to Grateful Dead fans.
 
-- 2027-02-21 04:00 — Los Tigres del Norte @ SAP Center at San Jose (San Jose)
-    ▹ ILLENIUM is a prominent figure in the electronic music scene, drawing large crowds with his energetic performances.
+- 2027-02-13 04:00 — Michael Shannon & Jason Narducy @ The Fillmore (San Francisco)
+    ▹ Michael Shannon & Jason Narducy performing R.E.M.'s Document offers a unique tribute with star power.
 
-- 2026-12-12 04:00 → 2026-12-13 04:00 — Jorma Kaukonen @ The Fillmore (San Francisco) [multi-night x2]
-    ▹ Jorma Kaukonen's performances are steeped in musical history, appealing to fans of classic rock.
+- 2027-02-14 03:30 — Dark Star Orchestra @ Fox Theater - Oakland (Oakland)
+    ▹ Dark Star Orchestra's shows are a treat for Grateful Dead fans, offering a faithful tribute.
 
-- 2027-02-13 03:30 — Dark Star Orchestra @ Fox Theater - Oakland (Oakland)
-    ▹ Primus continues to push boundaries in rock music, making their shows a must-see for adventurous fans.
+- 2027-03-17 02:00 — Chiodos @ The UC Theatre (Berkeley)
+    ▹ Frank Turner & The Sleeping Souls' tour appeals to fans of folk-punk, promising an energetic show.
 
-- 2026-12-21 03:00 — E-40 @ Fox Theater - Oakland (Oakland)
-    ▹ The Polish Ambassador is known for his engaging live shows, blending electronic music with a vibrant atmosphere.
+- 2027-02-26 04:00 — Spin Doctors @ The UC Theatre (Berkeley)
+    ▹ The Spin Doctors' anniversary tour taps into nostalgia, attracting fans of 90s rock.
 
-- 2027-01-04 04:00 — Lord Huron @ Fox Theater - Oakland (Oakland)
-    ▹ Lord Huron's atmospheric sound and storytelling make their live shows captivating experiences.
+- 2026-12-16 03:30 — Bernadette Peters @ Davies Symphony Hall (San Francisco)
 
-- 2027-03-11 04:00 — CHVRCHES @ Fox Theater - Oakland (Oakland)
-    ▹ CHVRCHES' electronic pop sound is perfect for live performances, attracting a dedicated fanbase.
-
-- 2027-01-10 04:00 — Ana Popovic @ Uptown Theatre Napa (Napa)
-    ▹ Ana Popovic is a talented blues guitarist, bringing a fresh sound to the genre.
-
-- 2026-12-11 04:00 — Strawberry Guy @ The Fillmore (San Francisco)
+- 2026-12-18 03:00 — 82MAJOR @ Great American Music Hall (San Francisco)
