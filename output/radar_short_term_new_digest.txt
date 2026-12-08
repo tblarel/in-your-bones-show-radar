@@ -1,38 +1,29 @@
 InYourBones — NEW Bay Area Shows (short_term)
 =============================================
 
-Found 12 new show(s) since last run:
+Found 9 new show(s) since last run:
 
-- 2026-12-31 04:00 → 2027-01-01 05:00 — Primus @ Fox Theater - Oakland (Oakland) [multi-night x2]
-    ▹ Primus is known for their unique sound and energetic performances, making their New Year's shows highly anticipated.
+- 2027-01-18 04:00 — Dogs In A Pile @ The Fillmore (San Francisco)
+    ▹ Dogs In A Pile is gaining traction in the jam band scene, making their show at The Fillmore noteworthy.
 
-- 2027-01-13 03:00 → 2027-01-14 03:00 — CAKE @ Fox Theater - Oakland (Oakland) [multi-night x2]
-    ▹ Dogs In A Pile is gaining traction in the jam band scene, promising an engaging live performance.
+- 2027-02-13 04:00 → 2027-02-14 04:00 — Michael Shannon & Jason Narducy @ The Fillmore (San Francisco) [multi-night x2]
+    ▹ Michael Shannon's tribute to R.E.M. is an intriguing blend of acting and music that will appeal to fans of both.
 
-- 2027-01-01 05:00 — The Return of Jackie and Judy @ The Fillmore (San Francisco)
-    ▹ The Return of Jackie and Judy offers a nostalgic New Year's Eve experience at a historic venue.
+- 2027-02-18 04:00 — Mike Gordon @ The Fillmore (San Francisco)
+    ▹ Mike Gordon's solo performance is a treat for Phish fans, promising an intimate and engaging experience.
 
-- 2026-12-20 03:30 → 2026-12-21 03:30 — The Allman Betts Family Revival @ The Fillmore (San Francisco) [multi-night x2]
-    ▹ The Allman Betts Family Revival is a notable legacy act, appealing to fans of classic rock.
+- 2027-02-21 04:00 — Railroad Earth @ The Fillmore (San Francisco)
+    ▹ Railroad Earth's unique blend of bluegrass and rock makes their show a compelling option for fans of the genre.
 
-- 2026-12-19 04:00 — Elvin Bishop @ Uptown Theatre Napa (Napa)
-    ▹ Elvin Bishop's legacy in blues music makes his performance a must-see for genre enthusiasts.
+- 2027-02-24 04:00 — Trampled By Turtles @ The Fillmore (San Francisco)
+    ▹ Trampled By Turtles' energetic performances are well-loved, making this show a great pick for fans of folk-rock.
 
-- 2027-02-07 03:30 — Grahame Lesh @ Bill Graham Civic Auditorium (San Francisco)
-    ▹ Grahame Lesh & Friends brings a unique twist to classic tunes, appealing to Grateful Dead fans.
+- 2027-01-02 04:00 — ILLENIUM @ Bill Graham Civic Auditorium (San Francisco)
+    ▹ ILLENIUM's electronic music and engaging live shows attract a dedicated fanbase, promising a high-energy event.
 
-- 2027-02-13 04:00 — Michael Shannon & Jason Narducy @ The Fillmore (San Francisco)
-    ▹ Michael Shannon & Jason Narducy performing R.E.M.'s Document offers a unique tribute with star power.
+- 2027-02-13 03:30 → 2027-02-14 03:30 — Dark Star Orchestra @ Fox Theater - Oakland (Oakland) [multi-night x2]
+    ▹ This two-day event by Dark Star Orchestra offers fans a chance to enjoy their music in a live setting.
 
-- 2027-02-14 03:30 — Dark Star Orchestra @ Fox Theater - Oakland (Oakland)
-    ▹ Dark Star Orchestra's shows are a treat for Grateful Dead fans, offering a faithful tribute.
+- 2026-12-24 04:00 — Ray and Paul @ The Independent (San Francisco)
 
-- 2027-03-17 02:00 — Chiodos @ The UC Theatre (Berkeley)
-    ▹ Frank Turner & The Sleeping Souls' tour appeals to fans of folk-punk, promising an energetic show.
-
-- 2027-02-26 04:00 — Spin Doctors @ The UC Theatre (Berkeley)
-    ▹ The Spin Doctors' anniversary tour taps into nostalgia, attracting fans of 90s rock.
-
-- 2026-12-16 03:30 — Bernadette Peters @ Davies Symphony Hall (San Francisco)
-
-- 2026-12-18 03:00 — 82MAJOR @ Great American Music Hall (San Francisco)
+- 2027-01-01 05:00 — Tainted Love @ Bimbo's 365 Club (San Francisco)

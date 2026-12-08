@@ -1,21 +1,18 @@
 InYourBones — NEW Bay Area Shows (far_out)
 ==========================================
 
-Found 6 new show(s) since last run:
+Found 5 new show(s) since last run:
 
-- 2027-04-16 03:00 — Yuri @ SAP Center at San Jose (San Jose)
-    ▹ Remi Wolf's eclectic style and energetic performances have gained her a dedicated following.
+- 2027-08-17 00:30 — Foo Fighters @ Shoreline Amphitheatre (Mountain View)
+    ▹ The Foo Fighters are known for their electrifying live shows, making their TAKE COVER TOUR highly anticipated.
 
-- 2027-06-09 02:30 — Matchbox Twenty @ Shoreline Amphitheatre (Mountain View)
-    ▹ Wilco's reputation for captivating live shows makes their multiple performances a must-see.
+- 2027-05-10 03:00 → 2027-05-11 03:00 — Wilco @ The Fillmore (San Francisco) [multi-night x2]
+    ▹ Wilco's Wilcoworld Tour is a highlight for indie rock fans, promising an intimate and engaging performance.
 
-- 2027-09-13 02:30 — Dermot Kennedy @ Bill Graham Civic Auditorium (San Francisco)
-    ▹ Dermot Kennedy's emotive performances have made him a standout in the contemporary music scene.
+- 2027-05-08 02:30 — Silversun Pickups @ The Castro Theatre (San Francisco)
+    ▹ Silversun Pickups are a staple in the indie rock scene, making their show a highly anticipated event.
 
-- 2027-05-03 03:00 — DIIV @ The Fillmore (San Francisco)
-    ▹ Poison the Well & Alexisonfire are influential in the post-hardcore scene, promising an intense show.
+- 2027-04-25 02:00 — Meshuggah @ Fox Theater - Oakland (Oakland)
+    ▹ Meshuggah's unique sound and dedicated following make their show a significant event in the metal scene.
 
-- 2027-05-07 03:00 — Tony Hadley @ Uptown Theatre Napa (Napa)
-    ▹ Tony Hadley's legacy in pop music makes his performance a nostalgic experience for fans.
-
-- 2027-03-31 03:00 — Dogpark @ The Independent (San Francisco)
+- 2027-04-07 01:30 — Forever K-Pop @ San Jose Civic (San Jose)
