@@ -1,28 +1,5 @@
 [
   {
-    "id": "G5vYZ_4K7itNp",
-    "ids": [
-      "G5vYZ_4K7itNp"
-    ],
-    "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
-    "primary_artist": "Queens of the Stone Age",
-    "venue_name": "Oakland Arena",
-    "city": "Oakland",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-oakland-california-05-04-2027/event/1C006554C4B298D6",
-    "window": "far_out",
-    "local_date": "2027-05-04",
-    "start_datetime": "2027-05-05T01:30:00+00:00",
-    "date_start": "2027-05-05T01:30:00+00:00",
-    "date_end": "2027-05-05T01:30:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.6489999999999999,
-    "ai_priority": 10,
-    "ai_reason": "Gus Dapperton is known for his unique sound and strong live performances, making this show a must-see."
-  },
-  {
     "id": "G5vYZ_fh6tm8u",
     "ids": [
       "G5vYZ_fh6tm8u",
@@ -44,8 +21,31 @@
     "multi_night": true,
     "night_count": 3,
     "score": 0.6489999999999999,
+    "ai_priority": 10,
+    "ai_reason": "Calvin Harris is a major figure in electronic music with a reputation for high-energy shows."
+  },
+  {
+    "id": "G5vYZ_4K7itNp",
+    "ids": [
+      "G5vYZ_4K7itNp"
+    ],
+    "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+    "primary_artist": "Queens of the Stone Age",
+    "venue_name": "Oakland Arena",
+    "city": "Oakland",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-oakland-california-05-04-2027/event/1C006554C4B298D6",
+    "window": "far_out",
+    "local_date": "2027-05-04",
+    "start_datetime": "2027-05-05T01:30:00+00:00",
+    "date_start": "2027-05-05T01:30:00+00:00",
+    "date_end": "2027-05-05T01:30:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.6489999999999999,
     "ai_priority": 9,
-    "ai_reason": "Calvin Harris's multiple performances in Oakland showcase his appeal and the excitement surrounding his tour."
+    "ai_reason": "Calvin Harris' multiple dates in Oakland showcase his popularity and the anticipation for his performances."
   },
   {
     "id": "G5vYZ_f5OoF-X",
@@ -68,35 +68,36 @@
     "night_count": 1,
     "score": 0.6549999999999999,
     "ai_priority": 8,
-    "ai_reason": "Def Leppard and Goo Goo Dolls offer a nostalgic experience for fans of classic rock."
+    "ai_reason": "Def Leppard and Goo Goo Dolls bring a nostalgic yet vibrant mix of rock to the stage."
   },
   {
-    "id": "G5vYZ_8RMVL2x",
+    "id": "G5vYZ_K6tphZ4",
     "ids": [
-      "G5vYZ_8RMVL2x"
+      "G5vYZ_K6tphZ4"
     ],
-    "name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
-    "primary_artist": "Yuri",
-    "venue_name": "SAP Center at San Jose",
-    "city": "San Jose",
+    "name": "Lizzy McAlpine: The Over Country Tour",
+    "primary_artist": "Lizzy McAlpine",
+    "venue_name": "Chase Center",
+    "city": "San Francisco",
     "state": "CA",
     "country": "US",
-    "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-jose-california-04-15-2027/event/1C00650BF7D1F3E2",
+    "url": "https://www.ticketmaster.com/lizzy-mcalpine-the-over-country-tour-san-francisco-california-07-13-2027/event/1C006531E959B015",
     "window": "far_out",
-    "local_date": "2027-04-15",
-    "start_datetime": "2027-04-16T03:00:00+00:00",
-    "date_start": "2027-04-16T03:00:00+00:00",
-    "date_end": "2027-04-16T03:00:00+00:00",
+    "local_date": "2027-07-13",
+    "start_datetime": "2027-07-14T02:00:00+00:00",
+    "date_start": "2027-07-14T02:00:00+00:00",
+    "date_end": "2027-07-14T02:00:00+00:00",
     "multi_night": false,
     "night_count": 1,
-    "score": 0.6459999999999999,
+    "score": 0.6549999999999999,
     "ai_priority": 8,
-    "ai_reason": "Tove Lo's ESTRUS TOUR is generating buzz with her dynamic pop performances."
+    "ai_reason": "Lizzy McAlpine's rising star status in pop music makes her tour a notable event."
   },
   {
     "id": "G5vYZ_9Nh_TjI",
     "ids": [
-      "G5vYZ_9Nh_TjI"
+      "G5vYZ_9Nh_TjI",
+      "G5vYZ_9NqvREo"
     ],
     "name": "Live 105 presents Foo Fighters: TAKE COVER TOUR 2027",
     "primary_artist": "Foo Fighters",
@@ -109,82 +110,35 @@
     "local_date": "2027-08-16",
     "start_datetime": "2027-08-17T00:30:00+00:00",
     "date_start": "2027-08-17T00:30:00+00:00",
-    "date_end": "2027-08-17T00:30:00+00:00",
+    "date_end": "2027-08-19T00:30:00+00:00",
+    "multi_night": true,
+    "night_count": 2,
+    "score": 0.6429999999999999,
+    "ai_priority": 7,
+    "ai_reason": "Foo Fighters are known for their electrifying performances, making their TAKE COVER TOUR a must-see."
+  },
+  {
+    "id": "G5vYZ_fBWbrN7",
+    "ids": [
+      "G5vYZ_fBWbrN7"
+    ],
+    "name": "Sienna Spiro: My House Tour (Extended)",
+    "primary_artist": "SIENNA SPIRO",
+    "venue_name": "Greek Theatre-U.C. Berkeley",
+    "city": "Berkeley",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/sienna-spiro-my-house-tour-extended-berkeley-california-09-07-2027/event/1C00654EBD61E8C4",
+    "window": "far_out",
+    "local_date": "2027-09-07",
+    "start_datetime": "2027-09-08T02:00:00+00:00",
+    "date_start": "2027-09-08T02:00:00+00:00",
+    "date_end": "2027-09-08T02:00:00+00:00",
     "multi_night": false,
     "night_count": 1,
     "score": 0.6429999999999999,
-    "ai_priority": 8,
-    "ai_reason": "The Foo Fighters are known for their electrifying live shows, making their TAKE COVER TOUR highly anticipated."
-  },
-  {
-    "id": "G5vYZ_4h12ymv",
-    "ids": [
-      "G5vYZ_4h12ymv"
-    ],
-    "name": "Ocean Alley North America '27",
-    "primary_artist": "Ocean Alley",
-    "venue_name": "Fox Theater - Oakland",
-    "city": "Oakland",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/ocean-alley-north-america-27-oakland-california-05-05-2027/event/1C006556CA3F9B81",
-    "window": "far_out",
-    "local_date": "2027-05-05",
-    "start_datetime": "2027-05-06T03:00:00+00:00",
-    "date_start": "2027-05-06T03:00:00+00:00",
-    "date_end": "2027-05-06T03:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.634,
-    "ai_priority": 8,
-    "ai_reason": "Ocean Alley brings a refreshing sound to the alternative rock scene, making their show noteworthy."
-  },
-  {
-    "id": "G5vYZ_KDN9Abg",
-    "ids": [
-      "G5vYZ_KDN9Abg"
-    ],
-    "name": "Carly Rae Jepsen: Day and Night Tour",
-    "primary_artist": "Carly Rae Jepsen",
-    "venue_name": "Bill Graham Civic Auditorium",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/carly-rae-jepsen-day-and-night-san-francisco-california-04-21-2027/event/1C00653EE35C5635",
-    "window": "far_out",
-    "local_date": "2027-04-21",
-    "start_datetime": "2027-04-22T02:30:00+00:00",
-    "date_start": "2027-04-22T02:30:00+00:00",
-    "date_end": "2027-04-22T02:30:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.6369999999999999,
     "ai_priority": 7,
-    "ai_reason": "Carly Rae Jepsen's Day and Night Tour promises a fun pop experience with her catchy hits."
-  },
-  {
-    "id": "G5vYZ_91UdvLd",
-    "ids": [
-      "G5vYZ_91UdvLd",
-      "G5vYZ_91U7oLu"
-    ],
-    "name": "An Evening with Wilco - Wilcoworld Tour 2027",
-    "primary_artist": "Wilco",
-    "venue_name": "The Fillmore",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/an-evening-with-wilco-wilcoworld-tour-san-francisco-california-05-09-2027/event/1C006572B60C17C3",
-    "window": "far_out",
-    "local_date": "2027-05-09",
-    "start_datetime": "2027-05-10T03:00:00+00:00",
-    "date_start": "2027-05-10T03:00:00+00:00",
-    "date_end": "2027-05-11T03:00:00+00:00",
-    "multi_night": true,
-    "night_count": 2,
-    "score": 0.634,
-    "ai_priority": 7,
-    "ai_reason": "Wilco's Wilcoworld Tour is a highlight for indie rock fans, promising an intimate and engaging performance."
+    "ai_reason": "An Evening with Wilco offers a unique experience for fans of indie rock."
   },
   {
     "id": "G5vYZ_4d3aAFZ",
@@ -207,99 +161,146 @@
     "night_count": 1,
     "score": 0.619,
     "ai_priority": 7,
-    "ai_reason": "DIIV's unique sound and dedicated fanbase make their show at The Fillmore a significant event."
+    "ai_reason": "Tove Lo's ESTRUS TOUR is highly anticipated, showcasing her strong live reputation."
   },
   {
-    "id": "G5vYZ_fBWbrN7",
+    "id": "G5vYZ_b2b_3qi",
     "ids": [
-      "G5vYZ_fBWbrN7"
+      "G5vYZ_b2b_3qi"
     ],
-    "name": "Sienna Spiro: My House Tour (Extended)",
-    "primary_artist": "SIENNA SPIRO",
+    "name": "Tove Lo - ESTRUS TOUR ",
+    "primary_artist": "Tove Lo",
     "venue_name": "Greek Theatre-U.C. Berkeley",
     "city": "Berkeley",
     "state": "CA",
     "country": "US",
-    "url": "https://www.ticketmaster.com/sienna-spiro-my-house-tour-extended-berkeley-california-09-07-2027/event/1C00654EBD61E8C4",
+    "url": "https://www.ticketmaster.com/tove-lo-estrus-tour-berkeley-california-04-15-2027/event/1C006583D865276C",
     "window": "far_out",
-    "local_date": "2027-09-07",
-    "start_datetime": "2027-09-08T02:00:00+00:00",
-    "date_start": "2027-09-08T02:00:00+00:00",
-    "date_end": "2027-09-08T02:00:00+00:00",
+    "local_date": "2027-04-15",
+    "start_datetime": "2027-04-16T01:30:00+00:00",
+    "date_start": "2027-04-16T01:30:00+00:00",
+    "date_end": "2027-04-16T01:30:00+00:00",
     "multi_night": false,
     "night_count": 1,
     "score": 0.6429999999999999,
     "ai_priority": 6,
-    "ai_reason": "Jason Isbell and the 400 Unit are known for their heartfelt performances, making this show a must-see."
+    "ai_reason": "Remi Wolf's Mud Tour is gaining attention for its energetic and engaging performances."
   },
   {
-    "id": "G5vYZ_4Q9vDOy",
+    "id": "G5vYZ_pMrwPIf",
     "ids": [
-      "G5vYZ_4Q9vDOy"
+      "G5vYZ_pMrwPIf"
     ],
-    "name": "DIIV: ZIRP! The World ",
-    "primary_artist": "DIIV",
+    "name": "Remi Wolf: The Mud Tour",
+    "primary_artist": "Remi Wolf",
+    "venue_name": "Greek Theatre-U.C. Berkeley",
+    "city": "Berkeley",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/remi-wolf-the-mud-tour-berkeley-california-04-30-2027/event/1C00656DDECA5A14",
+    "window": "far_out",
+    "local_date": "2027-04-30",
+    "start_datetime": "2027-05-01T03:00:00+00:00",
+    "date_start": "2027-05-01T03:00:00+00:00",
+    "date_end": "2027-05-01T03:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.6429999999999999,
+    "ai_priority": 6,
+    "ai_reason": "Jason Isbell and the 400 Unit are known for their compelling live shows, appealing to Americana fans."
+  },
+  {
+    "id": "G5vYZ_91UdvLd",
+    "ids": [
+      "G5vYZ_91UdvLd",
+      "G5vYZ_91U7oLu"
+    ],
+    "name": "An Evening with Wilco - Wilcoworld Tour 2027",
+    "primary_artist": "Wilco",
     "venue_name": "The Fillmore",
     "city": "San Francisco",
     "state": "CA",
     "country": "US",
-    "url": "https://www.ticketmaster.com/diiv-zirp-the-world-san-francisco-california-05-02-2027/event/1C0065569707B839",
+    "url": "https://www.ticketmaster.com/an-evening-with-wilco-wilcoworld-tour-san-francisco-california-05-09-2027/event/1C006572B60C17C3",
     "window": "far_out",
-    "local_date": "2027-05-02",
-    "start_datetime": "2027-05-03T03:00:00+00:00",
-    "date_start": "2027-05-03T03:00:00+00:00",
-    "date_end": "2027-05-03T03:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
+    "local_date": "2027-05-09",
+    "start_datetime": "2027-05-10T03:00:00+00:00",
+    "date_start": "2027-05-10T03:00:00+00:00",
+    "date_end": "2027-05-11T03:00:00+00:00",
+    "multi_night": true,
+    "night_count": 2,
     "score": 0.634,
     "ai_priority": 6,
-    "ai_reason": "The Wombats are known for their energetic live shows, making their performance a highlight for indie pop fans."
+    "ai_reason": "An Evening with Yo La Tengo is a treat for fans of alternative music."
   },
   {
-    "id": "G5vYZ_4MakcWY",
+    "id": "G5vYZ_4h12ymv",
     "ids": [
-      "G5vYZ_4MakcWY"
+      "G5vYZ_4h12ymv"
     ],
-    "name": "Silversun Pickups",
-    "primary_artist": "Silversun Pickups",
-    "venue_name": "The Castro Theatre",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/silversun-pickups-san-francisco-california-05-07-2027/event/1C00655DC91ADF70",
-    "window": "far_out",
-    "local_date": "2027-05-07",
-    "start_datetime": "2027-05-08T02:30:00+00:00",
-    "date_start": "2027-05-08T02:30:00+00:00",
-    "date_end": "2027-05-08T02:30:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.58,
-    "ai_priority": 6,
-    "ai_reason": "Silversun Pickups are a staple in the indie rock scene, making their show a highly anticipated event."
-  },
-  {
-    "id": "G5vYZ_4hQ7G_c",
-    "ids": [
-      "G5vYZ_4hQ7G_c"
-    ],
-    "name": "Meshuggah - The Forty-Year Anomaly Tour",
-    "primary_artist": "Meshuggah",
+    "name": "Ocean Alley North America '27",
+    "primary_artist": "Ocean Alley",
     "venue_name": "Fox Theater - Oakland",
     "city": "Oakland",
     "state": "CA",
     "country": "US",
-    "url": "https://www.ticketmaster.com/meshuggah-the-fortyyear-anomaly-tour-oakland-california-04-24-2027/event/1C006556DA10C66D",
+    "url": "https://www.ticketmaster.com/ocean-alley-north-america-27-oakland-california-05-05-2027/event/1C006556CA3F9B81",
     "window": "far_out",
-    "local_date": "2027-04-24",
-    "start_datetime": "2027-04-25T02:00:00+00:00",
-    "date_start": "2027-04-25T02:00:00+00:00",
-    "date_end": "2027-04-25T02:00:00+00:00",
+    "local_date": "2027-05-05",
+    "start_datetime": "2027-05-06T03:00:00+00:00",
+    "date_start": "2027-05-06T03:00:00+00:00",
+    "date_end": "2027-05-06T03:00:00+00:00",
     "multi_night": false,
     "night_count": 1,
-    "score": 0.559,
+    "score": 0.634,
     "ai_priority": 6,
-    "ai_reason": "Meshuggah's unique sound and dedicated following make their show a significant event in the metal scene."
+    "ai_reason": "DIIV's performance is anticipated for its unique sound and strong live presence."
+  },
+  {
+    "id": "G5vYZ_b2dsrt5",
+    "ids": [
+      "G5vYZ_b2dsrt5"
+    ],
+    "name": "An Evening with Yo La Tengo",
+    "primary_artist": "Yo La Tengo",
+    "venue_name": "The Fillmore",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/an-evening-with-yo-la-tengo-san-francisco-california-06-17-2027/event/1C006583C3C5EA4B",
+    "window": "far_out",
+    "local_date": "2027-06-17",
+    "start_datetime": "2027-06-18T03:00:00+00:00",
+    "date_start": "2027-06-18T03:00:00+00:00",
+    "date_end": "2027-06-18T03:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.634,
+    "ai_priority": 6,
+    "ai_reason": "An Evening with Yo La Tengo is a unique opportunity for fans of indie rock."
+  },
+  {
+    "id": "G5vYZ_fLdaick",
+    "ids": [
+      "G5vYZ_fLdaick"
+    ],
+    "name": "Levi.Sct",
+    "primary_artist": "Levi.Sct",
+    "venue_name": "Palace of Fine Arts",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/levisct-san-francisco-california-10-02-2027/event/1C006547C326CB46",
+    "window": "far_out",
+    "local_date": "2027-10-02",
+    "start_datetime": "2027-10-03T03:00:00+00:00",
+    "date_start": "2027-10-03T03:00:00+00:00",
+    "date_end": "2027-10-03T03:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.5950000000000001,
+    "ai_priority": 6,
+    "ai_reason": "DJ Shadow's performance is a highlight for fans of electronic and hip-hop music."
   },
   {
     "id": "G5vYZ_4h43lxF",
@@ -322,74 +323,29 @@
     "night_count": 1,
     "score": 0.535,
     "ai_priority": 6,
-    "ai_reason": "Luka Sulic's performance at the Palace of Fine Arts promises a captivating musical experience."
+    "ai_reason": "Lola Young's tour is generating buzz in the pop music scene."
   },
   {
-    "id": "G5vYZ_png5V68",
+    "id": "Z7r9jZ1AAAN-F",
     "ids": [
-      "G5vYZ_png5V68"
+      "Z7r9jZ1AAAN-F",
+      "Z7r9jZ1AAAN-a"
     ],
-    "name": "FOREVER K-Pop: A Celebration Concert",
-    "primary_artist": "Forever K-Pop",
-    "venue_name": "San Jose Civic",
-    "city": "San Jose",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/forever-kpop-a-celebration-concert-san-jose-california-04-06-2027/event/1C00656AB52F41D0",
-    "window": "far_out",
-    "local_date": "2027-04-06",
-    "start_datetime": "2027-04-07T01:30:00+00:00",
-    "date_start": "2027-04-07T01:30:00+00:00",
-    "date_end": "2027-04-07T01:30:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.661,
-    "ai_priority": null,
-    "ai_reason": null
-  },
-  {
-    "id": "G5vYZ_195TiVO",
-    "ids": [
-      "G5vYZ_195TiVO"
-    ],
-    "name": "Niall Horan: Dinner Party Live On Tour",
-    "primary_artist": "Niall Horan",
-    "venue_name": "Chase Center",
+    "name": "ADELA (6 and Over)",
+    "primary_artist": "ADÉLA",
+    "venue_name": "Warfield",
     "city": "San Francisco",
     "state": "CA",
     "country": "US",
-    "url": "https://www.ticketmaster.com/niall-horan-dinner-party-live-on-san-francisco-california-05-25-2027/event/1C0064A5CBFECD20",
+    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAN-F",
     "window": "far_out",
-    "local_date": "2027-05-25",
-    "start_datetime": "2027-05-26T02:30:00+00:00",
-    "date_start": "2027-05-26T02:30:00+00:00",
-    "date_end": "2027-05-26T02:30:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.6549999999999999,
-    "ai_priority": null,
-    "ai_reason": null
-  },
-  {
-    "id": "G5vYZ_K6tphZ4",
-    "ids": [
-      "G5vYZ_K6tphZ4"
-    ],
-    "name": "Lizzy McAlpine: The Over Country Tour",
-    "primary_artist": "Lizzy McAlpine",
-    "venue_name": "Chase Center",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/lizzy-mcalpine-the-over-country-tour-san-francisco-california-07-13-2027/event/1C006531E959B015",
-    "window": "far_out",
-    "local_date": "2027-07-13",
-    "start_datetime": "2027-07-14T02:00:00+00:00",
-    "date_start": "2027-07-14T02:00:00+00:00",
-    "date_end": "2027-07-14T02:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.6549999999999999,
+    "local_date": "2027-04-13",
+    "start_datetime": "2027-04-14T03:00:00+00:00",
+    "date_start": "2027-04-14T03:00:00+00:00",
+    "date_end": "2027-04-15T03:00:00+00:00",
+    "multi_night": true,
+    "night_count": 2,
+    "score": 0.664,
     "ai_priority": null,
     "ai_reason": null
   }

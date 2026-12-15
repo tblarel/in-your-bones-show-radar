@@ -1,18 +1,21 @@
 InYourBones — NEW Bay Area Shows (far_out)
 ==========================================
 
-Found 5 new show(s) since last run:
+Found 6 new show(s) since last run:
 
-- 2027-08-17 00:30 — Foo Fighters @ Shoreline Amphitheatre (Mountain View)
-    ▹ The Foo Fighters are known for their electrifying live shows, making their TAKE COVER TOUR highly anticipated.
+- 2027-08-17 00:30 → 2027-08-19 00:30 — Foo Fighters @ Shoreline Amphitheatre (Mountain View) [multi-night x2]
+    ▹ Foo Fighters are known for their electrifying performances, making their TAKE COVER TOUR a must-see.
 
-- 2027-05-10 03:00 → 2027-05-11 03:00 — Wilco @ The Fillmore (San Francisco) [multi-night x2]
-    ▹ Wilco's Wilcoworld Tour is a highlight for indie rock fans, promising an intimate and engaging performance.
+- 2027-04-16 01:30 — Tove Lo @ Greek Theatre-U.C. Berkeley (Berkeley)
+    ▹ Remi Wolf's Mud Tour is gaining attention for its energetic and engaging performances.
 
-- 2027-05-08 02:30 — Silversun Pickups @ The Castro Theatre (San Francisco)
-    ▹ Silversun Pickups are a staple in the indie rock scene, making their show a highly anticipated event.
+- 2027-05-01 03:00 — Remi Wolf @ Greek Theatre-U.C. Berkeley (Berkeley)
+    ▹ Jason Isbell and the 400 Unit are known for their compelling live shows, appealing to Americana fans.
 
-- 2027-04-25 02:00 — Meshuggah @ Fox Theater - Oakland (Oakland)
-    ▹ Meshuggah's unique sound and dedicated following make their show a significant event in the metal scene.
+- 2027-06-18 03:00 — Yo La Tengo @ The Fillmore (San Francisco)
+    ▹ An Evening with Yo La Tengo is a unique opportunity for fans of indie rock.
 
-- 2027-04-07 01:30 — Forever K-Pop @ San Jose Civic (San Jose)
+- 2027-10-03 03:00 — Levi.Sct @ Palace of Fine Arts (San Francisco)
+    ▹ DJ Shadow's performance is a highlight for fans of electronic and hip-hop music.
+
+- 2027-04-14 03:00 → 2027-04-15 03:00 — ADÉLA @ Warfield (San Francisco) [multi-night x2]

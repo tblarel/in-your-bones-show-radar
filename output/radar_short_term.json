@@ -21,7 +21,7 @@
     "night_count": 2,
     "score": 0.694,
     "ai_priority": 10,
-    "ai_reason": "Primus is a legendary band with a strong live reputation, making their New Year's Eve shows highly anticipated."
+    "ai_reason": "Primus is a legendary band known for their unique sound and energetic live performances, making this a must-see event."
   },
   {
     "id": "G5vYZ_2MrSP3Q",
@@ -44,30 +44,7 @@
     "night_count": 1,
     "score": 0.694,
     "ai_priority": 9,
-    "ai_reason": "Lord Huron's atmospheric sound and storytelling make this an exciting show for fans of indie folk."
-  },
-  {
-    "id": "G5vYZ_fhQd0-P",
-    "ids": [
-      "G5vYZ_fhQd0-P"
-    ],
-    "name": "KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST",
-    "primary_artist": "Kenshi Yonezu",
-    "venue_name": "Oakland Arena",
-    "city": "Oakland",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/kenshi-yonezu-20262027-world-tour-ghost-oakland-california-02-04-2027/event/1C006546DA0E4865",
-    "window": "short_term",
-    "local_date": "2027-02-04",
-    "start_datetime": "2027-02-05T04:00:00+00:00",
-    "date_start": "2027-02-05T04:00:00+00:00",
-    "date_end": "2027-02-05T04:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.6789999999999999,
-    "ai_priority": 9,
-    "ai_reason": "Kenshi Yonezu is a rising star in the J-Pop scene, and his world tour is generating significant buzz."
+    "ai_reason": "Lord Huron has a captivating live presence and a strong following, making this show highly anticipated."
   },
   {
     "id": "G5vYZ_fHfogyq",
@@ -89,56 +66,148 @@
     "date_end": "2027-01-14T03:00:00+00:00",
     "multi_night": true,
     "night_count": 2,
-    "score": 0.664,
-    "ai_priority": 8,
-    "ai_reason": "CAKE's benefit concert for Ukraine adds a meaningful layer to their performance, attracting socially conscious fans."
+    "score": 0.694,
+    "ai_priority": 9,
+    "ai_reason": "CAKE's unique sound and commitment to social causes make their performance for Ukraine particularly noteworthy."
   },
   {
-    "id": "G5vYZ_fNGd3J5",
+    "id": "rZ7HnEZ1A4eePN",
     "ids": [
-      "G5vYZ_fNGd3J5"
+      "rZ7HnEZ1A4eePN",
+      "rZ7HnEZ1Af8dAf"
     ],
-    "name": "Dogs In A Pile",
-    "primary_artist": "Dogs In A Pile",
-    "venue_name": "The Fillmore",
+    "name": "Thievery Corporation",
+    "primary_artist": "Thievery Corporation",
+    "venue_name": "The Independent",
     "city": "San Francisco",
     "state": "CA",
     "country": "US",
-    "url": "https://www.ticketmaster.com/dogs-in-a-pile-san-francisco-california-01-17-2027/event/1C006548CC0D298B",
+    "url": "https://www.ticketweb.com/event/thievery-corporation-the-independent-tickets/15082963",
     "window": "short_term",
-    "local_date": "2027-01-17",
-    "start_datetime": "2027-01-18T04:00:00+00:00",
-    "date_start": "2027-01-18T04:00:00+00:00",
-    "date_end": "2027-01-18T04:00:00+00:00",
+    "local_date": "2026-12-30",
+    "start_datetime": "2026-12-31T05:00:00+00:00",
+    "date_start": "2026-12-31T05:00:00+00:00",
+    "date_end": "2027-01-01T05:00:00+00:00",
+    "multi_night": true,
+    "night_count": 2,
+    "score": 0.6789999999999999,
+    "ai_priority": 8,
+    "ai_reason": "Thievery Corporation is known for their eclectic sound and engaging live shows, drawing a diverse audience."
+  },
+  {
+    "id": "Z7r9jZ1AAe7uU",
+    "ids": [
+      "Z7r9jZ1AAe7uU"
+    ],
+    "name": "Deltron 3030 w/ Prince Paul",
+    "primary_artist": "Deltron 3030",
+    "venue_name": "Warfield",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe7uU",
+    "window": "short_term",
+    "local_date": "2026-12-31",
+    "start_datetime": "2027-01-01T04:30:00+00:00",
+    "date_start": "2027-01-01T04:30:00+00:00",
+    "date_end": "2027-01-01T04:30:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.664,
+    "ai_priority": 8,
+    "ai_reason": "Deltron 3030's unique blend of hip-hop and storytelling makes their live performance a standout event."
+  },
+  {
+    "id": "G5vYZ_fH0gQZ5",
+    "ids": [
+      "G5vYZ_fH0gQZ5"
+    ],
+    "name": "CHVRCHES - LIVE 2027",
+    "primary_artist": "CHVRCHES",
+    "venue_name": "Fox Theater - Oakland",
+    "city": "Oakland",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/chvrches-live-2027-oakland-california-03-10-2027/event/1C00654F24D5A00B",
+    "window": "short_term",
+    "local_date": "2027-03-10",
+    "start_datetime": "2027-03-11T04:00:00+00:00",
+    "date_start": "2027-03-11T04:00:00+00:00",
+    "date_end": "2027-03-11T04:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.664,
+    "ai_priority": 8,
+    "ai_reason": "CHVRCHES' electronic sound and dynamic stage presence make their live show a highly anticipated event."
+  },
+  {
+    "id": "G5vYZ_KVSzURN",
+    "ids": [
+      "G5vYZ_KVSzURN"
+    ],
+    "name": "AJ McLean presents Alexander James: The Better Man Tour",
+    "primary_artist": "AJ McLean",
+    "venue_name": "August Hall",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/aj-mclean-presents-alexander-james-the-san-francisco-california-01-13-2027/event/1C00653D33E36BE3",
+    "window": "short_term",
+    "local_date": "2027-01-13",
+    "start_datetime": "2027-01-14T04:00:00+00:00",
+    "date_start": "2027-01-14T04:00:00+00:00",
+    "date_end": "2027-01-14T04:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.6789999999999999,
+    "ai_priority": 7,
+    "ai_reason": "AJ McLean's solo tour adds an interesting twist for fans of the Backstreet Boys, appealing to nostalgia."
+  },
+  {
+    "id": "G5vYZ_fhQd0-P",
+    "ids": [
+      "G5vYZ_fhQd0-P"
+    ],
+    "name": "KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST",
+    "primary_artist": "Kenshi Yonezu",
+    "venue_name": "Oakland Arena",
+    "city": "Oakland",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/kenshi-yonezu-20262027-world-tour-ghost-oakland-california-02-04-2027/event/1C006546DA0E4865",
+    "window": "short_term",
+    "local_date": "2027-02-04",
+    "start_datetime": "2027-02-05T04:00:00+00:00",
+    "date_start": "2027-02-05T04:00:00+00:00",
+    "date_end": "2027-02-05T04:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.6789999999999999,
+    "ai_priority": 7,
+    "ai_reason": "Kenshi Yonezu's world tour is a significant event for fans of J-Pop, showcasing a rising star on the global stage."
+  },
+  {
+    "id": "G5vYZ_K0kD1GQ",
+    "ids": [
+      "G5vYZ_K0kD1GQ"
+    ],
+    "name": "Dark Star Orchestra - 2/12",
+    "primary_artist": "Dark Star Orchestra",
+    "venue_name": "Fox Theater - Oakland",
+    "city": "Oakland",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/dark-star-orchestra-212-oakland-california-02-12-2027/event/1C00653906ECA31A",
+    "window": "short_term",
+    "local_date": "2027-02-12",
+    "start_datetime": "2027-02-13T03:30:00+00:00",
+    "date_start": "2027-02-13T03:30:00+00:00",
+    "date_end": "2027-02-13T03:30:00+00:00",
     "multi_night": false,
     "night_count": 1,
     "score": 0.664,
     "ai_priority": 7,
-    "ai_reason": "Dogs In A Pile is gaining traction in the jam band scene, making their show at The Fillmore noteworthy."
-  },
-  {
-    "id": "G5vYZ_KNr5HpR",
-    "ids": [
-      "G5vYZ_KNr5HpR",
-      "G5vYZ_KNrGHpT"
-    ],
-    "name": "Michael Shannon & Jason Narducy and Friends play R.E.M.'s Document",
-    "primary_artist": "Michael Shannon & Jason Narducy",
-    "venue_name": "The Fillmore",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/michael-shannon-jason-narducy-and-friends-san-francisco-california-02-12-2027/event/1C006538DE2FC5AF",
-    "window": "short_term",
-    "local_date": "2027-02-12",
-    "start_datetime": "2027-02-13T04:00:00+00:00",
-    "date_start": "2027-02-13T04:00:00+00:00",
-    "date_end": "2027-02-14T04:00:00+00:00",
-    "multi_night": true,
-    "night_count": 2,
-    "score": 0.664,
-    "ai_priority": 7,
-    "ai_reason": "Michael Shannon's tribute to R.E.M. is an intriguing blend of acting and music that will appeal to fans of both."
+    "ai_reason": "ILLENIUM's electronic music and immersive live shows attract a dedicated fanbase, promising an exciting night."
   },
   {
     "id": "G5vYZ_9rDEqvq",
@@ -161,76 +230,7 @@
     "night_count": 1,
     "score": 0.664,
     "ai_priority": 7,
-    "ai_reason": "Mike Gordon's solo performance is a treat for Phish fans, promising an intimate and engaging experience."
-  },
-  {
-    "id": "G5vYZ_pK00s0_",
-    "ids": [
-      "G5vYZ_pK00s0_"
-    ],
-    "name": "An Evening With Railroad Earth",
-    "primary_artist": "Railroad Earth",
-    "venue_name": "The Fillmore",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/an-evening-with-railroad-earth-san-francisco-california-02-20-2027/event/1C006564E4931919",
-    "window": "short_term",
-    "local_date": "2027-02-20",
-    "start_datetime": "2027-02-21T04:00:00+00:00",
-    "date_start": "2027-02-21T04:00:00+00:00",
-    "date_end": "2027-02-21T04:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.664,
-    "ai_priority": 7,
-    "ai_reason": "Railroad Earth's unique blend of bluegrass and rock makes their show a compelling option for fans of the genre."
-  },
-  {
-    "id": "G5vYZ_p524GIV",
-    "ids": [
-      "G5vYZ_p524GIV"
-    ],
-    "name": "Trampled By Turtles",
-    "primary_artist": "Trampled By Turtles",
-    "venue_name": "The Fillmore",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/trampled-by-turtles-san-francisco-california-02-23-2027/event/1C006562CF54CA34",
-    "window": "short_term",
-    "local_date": "2027-02-23",
-    "start_datetime": "2027-02-24T04:00:00+00:00",
-    "date_start": "2027-02-24T04:00:00+00:00",
-    "date_end": "2027-02-24T04:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.664,
-    "ai_priority": 7,
-    "ai_reason": "Trampled By Turtles' energetic performances are well-loved, making this show a great pick for fans of folk-rock."
-  },
-  {
-    "id": "G5vYZ_fH0gQZ5",
-    "ids": [
-      "G5vYZ_fH0gQZ5"
-    ],
-    "name": "CHVRCHES - LIVE 2027",
-    "primary_artist": "CHVRCHES",
-    "venue_name": "Fox Theater - Oakland",
-    "city": "Oakland",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/chvrches-live-2027-oakland-california-03-10-2027/event/1C00654F24D5A00B",
-    "window": "short_term",
-    "local_date": "2027-03-10",
-    "start_datetime": "2027-03-11T04:00:00+00:00",
-    "date_start": "2027-03-11T04:00:00+00:00",
-    "date_end": "2027-03-11T04:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.664,
-    "ai_priority": 7,
-    "ai_reason": "CHVRCHES' synth-pop sound and strong live presence make their upcoming show a highly anticipated event."
+    "ai_reason": "Mike Gordon's solo performance offers a unique experience for fans of Phish and jam band music."
   },
   {
     "id": "G5vYZ_KUqZNDV",
@@ -253,7 +253,53 @@
     "night_count": 1,
     "score": 0.6519999999999999,
     "ai_priority": 7,
-    "ai_reason": "ILLENIUM's electronic music and engaging live shows attract a dedicated fanbase, promising a high-energy event."
+    "ai_reason": "Polyphia's innovative sound and engaging performances make their show a must-see for fans of modern rock."
+  },
+  {
+    "id": "G5vYZ_4BOmDw5",
+    "ids": [
+      "G5vYZ_4BOmDw5"
+    ],
+    "name": "The Return of Jackie and Judy - New Year's Eve San Francisco",
+    "primary_artist": "The Return of Jackie and Judy",
+    "venue_name": "The Fillmore",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/the-return-of-jackie-and-judy-san-francisco-california-12-31-2026/event/1C00655EA0BBBC8B",
+    "window": "short_term",
+    "local_date": "2026-12-31",
+    "start_datetime": "2027-01-01T05:00:00+00:00",
+    "date_start": "2027-01-01T05:00:00+00:00",
+    "date_end": "2027-01-01T05:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.694,
+    "ai_priority": 6,
+    "ai_reason": "The Return of Jackie and Judy offers a nostalgic experience at a beloved venue, appealing to fans of the original act."
+  },
+  {
+    "id": "G5vYZ_K1bqhUt",
+    "ids": [
+      "G5vYZ_K1bqhUt"
+    ],
+    "name": "Ana Popovic",
+    "primary_artist": "Ana Popovic",
+    "venue_name": "Uptown Theatre Napa",
+    "city": "Napa",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/ana-popovic-napa-california-01-09-2027/event/1C0065329875BDA9",
+    "window": "short_term",
+    "local_date": "2027-01-09",
+    "start_datetime": "2027-01-10T04:00:00+00:00",
+    "date_start": "2027-01-10T04:00:00+00:00",
+    "date_end": "2027-01-10T04:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.6729999999999999,
+    "ai_priority": 6,
+    "ai_reason": "Ana Popovic's blues-infused performance promises to be a captivating experience for music lovers."
   },
   {
     "id": "G5vYZ_4nuFzmg",
@@ -276,77 +322,30 @@
     "night_count": 1,
     "score": 0.6669999999999999,
     "ai_priority": 6,
-    "ai_reason": "Grahame Lesh & Friends offer a unique jam experience that appeals to fans of the Grateful Dead legacy."
+    "ai_reason": "Grahame Lesh & Friends brings a unique blend of music and collaboration, appealing to fans of the Grateful Dead legacy."
   },
   {
-    "id": "G5vYZ_K0kD1GQ",
+    "id": "G5vYZ_KM9ZwwU",
     "ids": [
-      "G5vYZ_K0kD1GQ",
-      "G5vYZ_K0Fc1ij"
+      "G5vYZ_KM9ZwwU"
     ],
-    "name": "Dark Star Orchestra - 2/12",
-    "primary_artist": "Dark Star Orchestra",
-    "venue_name": "Fox Theater - Oakland",
-    "city": "Oakland",
+    "name": "Our House: The Music Of Crosby, Stills, Nash & Young",
+    "primary_artist": "Our House: The Music Of Crosby, Stills, Nash & Young",
+    "venue_name": "Uptown Theatre Napa",
+    "city": "Napa",
     "state": "CA",
     "country": "US",
-    "url": "https://www.ticketmaster.com/dark-star-orchestra-212-oakland-california-02-12-2027/event/1C00653906ECA31A",
+    "url": "https://www.ticketmaster.com/our-house-the-music-of-crosby-napa-california-01-22-2027/event/1C00653DD7032CB6",
     "window": "short_term",
-    "local_date": "2027-02-12",
-    "start_datetime": "2027-02-13T03:30:00+00:00",
-    "date_start": "2027-02-13T03:30:00+00:00",
-    "date_end": "2027-02-14T03:30:00+00:00",
-    "multi_night": true,
-    "night_count": 2,
-    "score": 0.664,
+    "local_date": "2027-01-22",
+    "start_datetime": "2027-01-23T04:00:00+00:00",
+    "date_start": "2027-01-23T04:00:00+00:00",
+    "date_end": "2027-01-23T04:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.643,
     "ai_priority": 6,
-    "ai_reason": "This two-day event by Dark Star Orchestra offers fans a chance to enjoy their music in a live setting."
-  },
-  {
-    "id": "G5vYZ_4BOmDw5",
-    "ids": [
-      "G5vYZ_4BOmDw5"
-    ],
-    "name": "The Return of Jackie and Judy - New Year's Eve San Francisco",
-    "primary_artist": "The Return of Jackie and Judy",
-    "venue_name": "The Fillmore",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/the-return-of-jackie-and-judy-san-francisco-california-12-31-2026/event/1C00655EA0BBBC8B",
-    "window": "short_term",
-    "local_date": "2026-12-31",
-    "start_datetime": "2027-01-01T05:00:00+00:00",
-    "date_start": "2027-01-01T05:00:00+00:00",
-    "date_end": "2027-01-01T05:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.694,
-    "ai_priority": null,
-    "ai_reason": null
-  },
-  {
-    "id": "rZ7HnEZ1AfCZZf",
-    "ids": [
-      "rZ7HnEZ1AfCZZf"
-    ],
-    "name": "Ray and Paul",
-    "primary_artist": "Ray and Paul",
-    "venue_name": "The Independent",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketweb.com/event/ray-and-paul-the-independent-tickets/14380014",
-    "window": "short_term",
-    "local_date": "2026-12-23",
-    "start_datetime": "2026-12-24T04:00:00+00:00",
-    "date_start": "2026-12-24T04:00:00+00:00",
-    "date_end": "2026-12-24T04:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.6789999999999999,
-    "ai_priority": null,
-    "ai_reason": null
+    "ai_reason": "Our House: The Music of Crosby, Stills, Nash & Young offers a nostalgic experience for fans of classic rock."
   },
   {
     "id": "rZ7HnEZ1AfCkGV",
@@ -365,6 +364,29 @@
     "start_datetime": "2027-01-01T05:00:00+00:00",
     "date_start": "2027-01-01T05:00:00+00:00",
     "date_end": "2027-01-01T05:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.6789999999999999,
+    "ai_priority": null,
+    "ai_reason": null
+  },
+  {
+    "id": "rZ7HnEZ1Af88Z7",
+    "ids": [
+      "rZ7HnEZ1Af88Z7"
+    ],
+    "name": "SHĀHERI",
+    "primary_artist": "SHĀHERI",
+    "venue_name": "The Independent",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketweb.com/event/shheri-the-independent-tickets/14410004",
+    "window": "short_term",
+    "local_date": "2027-01-02",
+    "start_datetime": "2027-01-03T05:00:00+00:00",
+    "date_start": "2027-01-03T05:00:00+00:00",
+    "date_end": "2027-01-03T05:00:00+00:00",
     "multi_night": false,
     "night_count": 1,
     "score": 0.6789999999999999,
