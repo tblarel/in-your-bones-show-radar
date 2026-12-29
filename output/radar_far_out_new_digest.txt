@@ -1,33 +1,21 @@
 InYourBones — NEW Bay Area Shows (far_out)
 ==========================================
 
-Found 10 new show(s) since last run:
+Found 6 new show(s) since last run:
 
-- 2027-05-26 02:30 — Niall Horan @ Chase Center (San Francisco)
-    ▹ Niall Horan's Dinner Party Live On Tour offers a unique concept that combines dining with live music, appealing to fans of pop.
+- 2027-05-01 03:00 — Remi Wolf @ Greek Theatre-U.C. Berkeley (Berkeley)
+    ▹ Remi Wolf's vibrant style and energetic performances make her a standout act to see live.
 
-- 2027-04-21 01:30 — PRESIDENT @ The Masonic (San Francisco)
-    ▹ PRESIDENT's North American tour is generating buzz, and their performance at The Masonic is likely to attract attention.
+- 2027-05-03 03:00 — DIIV @ The Fillmore (San Francisco)
+    ▹ DIIV's unique sound and live energy make their performance at The Fillmore a notable event.
 
-- 2027-06-09 02:30 — Matchbox Twenty @ Shoreline Amphitheatre (Mountain View)
-    ▹ Matchbox Twenty's nostalgia factor and solid catalog make their 30th-anniversary tour a significant event.
+- 2027-05-10 03:00 → 2027-05-14 03:00 — Wilco @ The Fillmore (San Francisco) [multi-night x4]
+    ▹ Wilco's Wilcoworld Tour promises an engaging experience for fans of indie rock.
 
-- 2027-09-20 01:30 — Lynyrd Skynyrd @ Shoreline Amphitheatre (Mountain View)
-    ▹ Third Eye Blind's nostalgic appeal and strong live reputation make their show a significant event.
+- 2027-05-21 03:00 — Two Door Cinema Club @ Fox Theater - Oakland (Oakland)
+    ▹ Two Door Cinema Club's anniversary tour promises a nostalgic trip for fans of their early hits.
 
-- 2027-05-10 03:00 — Wilco @ The Fillmore (San Francisco)
-    ▹ Wilco's Wilcoworld Tour is highly anticipated among indie rock fans, promising an engaging performance.
+- 2027-05-20 03:00 — Midnight Generation @ The Fillmore (San Francisco)
+    ▹ Midnight Generation's tour is a chance to see an emerging act with a fresh sound.
 
-- 2027-04-26 03:00 — Angèle @ The Masonic (San Francisco)
-    ▹ Deftones are known for their intense live shows, making their North American tour a must-see for fans.
-
-- 2027-05-07 03:00 — Tony Hadley @ Uptown Theatre Napa (Napa)
-    ▹ Tony Hadley's show at Uptown Theatre Napa appeals to fans of classic pop and nostalgia.
-
-- 2027-05-17 03:00 — Marc Anthony @ Chase Center (San Francisco)
-    ▹ Durand Jones & The Indications are gaining recognition for their soulful performances, appealing to a growing audience.
-
-- 2027-04-25 02:00 — Meshuggah @ Fox Theater - Oakland (Oakland)
-    ▹ Meshuggah's tour is highly anticipated among metal fans, showcasing their powerful live performance.
-
-- 2027-08-11 02:30 — KPop Demon Hunters @ Oakland Arena (Oakland)
+- 2027-04-28 03:00 — FORAGER @ The Independent (San Francisco)

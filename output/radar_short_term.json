@@ -1,28 +1,5 @@
 [
   {
-    "id": "G5vYZ_2MrSP3Q",
-    "ids": [
-      "G5vYZ_2MrSP3Q"
-    ],
-    "name": "An Evening with Lord Huron",
-    "primary_artist": "Lord Huron",
-    "venue_name": "Fox Theater - Oakland",
-    "city": "Oakland",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/an-evening-with-lord-huron-oakland-california-01-03-2027/event/1C0064FDDECE549A",
-    "window": "short_term",
-    "local_date": "2027-01-03",
-    "start_datetime": "2027-01-04T04:00:00+00:00",
-    "date_start": "2027-01-04T04:00:00+00:00",
-    "date_end": "2027-01-04T04:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.694,
-    "ai_priority": 10,
-    "ai_reason": "Lord Huron has a strong live reputation and their storytelling style resonates well with fans."
-  },
-  {
     "id": "G5vYZ_fHfogyq",
     "ids": [
       "G5vYZ_fHfogyq",
@@ -43,8 +20,8 @@
     "multi_night": true,
     "night_count": 2,
     "score": 0.694,
-    "ai_priority": 9,
-    "ai_reason": "CAKE's unique sound and commitment to social causes make their shows compelling and relevant."
+    "ai_priority": 10,
+    "ai_reason": "CAKE's 'United for Ukraine' shows are not only musically significant but also support a humanitarian cause, making them a must-see."
   },
   {
     "id": "G5vYZ_fNGd3J5",
@@ -67,30 +44,7 @@
     "night_count": 1,
     "score": 0.694,
     "ai_priority": 8,
-    "ai_reason": "Dogs In A Pile is gaining buzz in the indie scene, making them a fresh act to catch live."
-  },
-  {
-    "id": "G5vYZ_CUC0Jxp",
-    "ids": [
-      "G5vYZ_CUC0Jxp"
-    ],
-    "name": "Jesse Cook: Forever Live Tour ",
-    "primary_artist": "Jesse Cook",
-    "venue_name": "Palace of Fine Arts",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/jesse-cook-forever-live-tour-san-francisco-california-01-17-2027/event/1C0064ED8E926896",
-    "window": "short_term",
-    "local_date": "2027-01-17",
-    "start_datetime": "2027-01-18T03:30:00+00:00",
-    "date_start": "2027-01-18T03:30:00+00:00",
-    "date_end": "2027-01-18T03:30:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.6849999999999999,
-    "ai_priority": 8,
-    "ai_reason": "Jesse Cook's fusion of world music and guitar virtuosity promises an engaging live experience."
+    "ai_reason": "Dogs In A Pile has been gaining buzz for their energetic live shows, making them a rising act to catch."
   },
   {
     "id": "Z7r9jZ1AAe4Q3",
@@ -112,77 +66,8 @@
     "multi_night": false,
     "night_count": 1,
     "score": 0.6819999999999999,
-    "ai_priority": 8,
-    "ai_reason": "True Widow's atmospheric sound and strong live presence make them a must-see for rock fans."
-  },
-  {
-    "id": "rZ7HnEZ1Af8-_7",
-    "ids": [
-      "rZ7HnEZ1Af8-_7"
-    ],
-    "name": "Sab Star",
-    "primary_artist": "Sab Star",
-    "venue_name": "The Independent",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketweb.com/event/sab-star-the-independent-tickets/14421644",
-    "window": "short_term",
-    "local_date": "2027-01-06",
-    "start_datetime": "2027-01-07T04:00:00+00:00",
-    "date_start": "2027-01-07T04:00:00+00:00",
-    "date_end": "2027-01-07T04:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.6789999999999999,
     "ai_priority": 7,
-    "ai_reason": "Sab Star's unique blend of genres is intriguing and could attract a diverse audience."
-  },
-  {
-    "id": "rZ7HnEZ1AfGpfV",
-    "ids": [
-      "rZ7HnEZ1AfGpfV"
-    ],
-    "name": "Live on the Stoop",
-    "primary_artist": "Live on the Stoop",
-    "venue_name": "The Independent",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketweb.com/event/live-on-the-stoop-the-independent-tickets/14316534",
-    "window": "short_term",
-    "local_date": "2027-01-07",
-    "start_datetime": "2027-01-08T04:00:00+00:00",
-    "date_start": "2027-01-08T04:00:00+00:00",
-    "date_end": "2027-01-08T04:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.6789999999999999,
-    "ai_priority": 7,
-    "ai_reason": "Com Truise and Matthew Dear's b2b performance is a highlight for electronic music lovers."
-  },
-  {
-    "id": "rZ7HnEZ1AfuwPV",
-    "ids": [
-      "rZ7HnEZ1AfuwPV"
-    ],
-    "name": "Scott Pemberton + The Westones + Boot Juice",
-    "primary_artist": "Scott Pemberton + The Westones + Boot Juice",
-    "venue_name": "The Independent",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketweb.com/event/scott-pemberton-the-westones-the-independent-tickets/14372974",
-    "window": "short_term",
-    "local_date": "2027-01-09",
-    "start_datetime": "2027-01-10T05:00:00+00:00",
-    "date_start": "2027-01-10T05:00:00+00:00",
-    "date_end": "2027-01-10T05:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.6789999999999999,
-    "ai_priority": 7,
-    "ai_reason": "Scott Pemberton's blend of rock and funk is sure to energize the crowd at The Independent."
+    "ai_reason": "True Widow's atmospheric sound and strong live reputation make their show at Great American Music Hall a compelling choice."
   },
   {
     "id": "G5vYZ_KVSzURN",
@@ -205,7 +90,7 @@
     "night_count": 1,
     "score": 0.6789999999999999,
     "ai_priority": 7,
-    "ai_reason": "AJ McLean's solo tour adds a nostalgic touch for fans of early 2000s pop."
+    "ai_reason": "AJ McLean's solo tour offers a unique chance to see a member of the Backstreet Boys in an intimate setting."
   },
   {
     "id": "rZ7HnEZ1Af8UZ0",
@@ -227,100 +112,54 @@
     "multi_night": false,
     "night_count": 1,
     "score": 0.6789999999999999,
-    "ai_priority": 7,
-    "ai_reason": "Karl Denson's AfroSonic promises a vibrant mix of funk and jazz that will get the audience moving."
+    "ai_priority": 6,
+    "ai_reason": "Karl Denson's AfroSonic promises a vibrant night of funk and soul, appealing to fans of live jam music."
   },
   {
-    "id": "rZ7HnEZ1Af8tPf",
+    "id": "G5vYZ_KSG-6ey",
     "ids": [
-      "rZ7HnEZ1Af8tPf"
+      "G5vYZ_KSG-6ey"
     ],
-    "name": "mayday mae!",
-    "primary_artist": "mayday mae!",
-    "venue_name": "The Independent",
+    "name": "Bad Suns - Disappear Here: A Ten Year Celebration",
+    "primary_artist": "Bad Suns",
+    "venue_name": "August Hall",
     "city": "San Francisco",
     "state": "CA",
     "country": "US",
-    "url": "https://www.ticketweb.com/event/mayday-mae-the-independent-tickets/14429954",
+    "url": "https://www.ticketmaster.com/bad-suns-disappear-here-a-ten-san-francisco-california-01-25-2027/event/1C00653CCC8470B9",
     "window": "short_term",
-    "local_date": "2027-01-14",
-    "start_datetime": "2027-01-15T04:00:00+00:00",
-    "date_start": "2027-01-15T04:00:00+00:00",
-    "date_end": "2027-01-15T04:00:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.6789999999999999,
-    "ai_priority": 7,
-    "ai_reason": "mayday mae! is an up-and-coming act that could resonate well with indie music fans."
-  },
-  {
-    "id": "rZ7HnEZ1AfGMjV",
-    "ids": [
-      "rZ7HnEZ1AfGMjV"
-    ],
-    "name": "Sister Nancy & the Steady Rock Band",
-    "primary_artist": "Sister Nancy",
-    "venue_name": "The Independent",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketweb.com/event/sister-nancy-the-steady-the-independent-tickets/14337734",
-    "window": "short_term",
-    "local_date": "2027-01-15",
-    "start_datetime": "2027-01-16T05:00:00+00:00",
-    "date_start": "2027-01-16T05:00:00+00:00",
-    "date_end": "2027-01-16T05:00:00+00:00",
+    "local_date": "2027-01-25",
+    "start_datetime": "2027-01-26T04:00:00+00:00",
+    "date_start": "2027-01-26T04:00:00+00:00",
+    "date_end": "2027-01-26T04:00:00+00:00",
     "multi_night": false,
     "night_count": 1,
     "score": 0.6789999999999999,
     "ai_priority": 6,
-    "ai_reason": "Sister Nancy's performance will attract reggae fans looking for authentic sounds."
+    "ai_reason": "Bad Suns' 10-year celebration of 'Disappear Here' is a nostalgic trip for fans of modern alt-rock."
   },
   {
-    "id": "rZ7HnEZ1Af16_V",
+    "id": "G5vYZ_9JtzyiF",
     "ids": [
-      "rZ7HnEZ1Af16_V"
+      "G5vYZ_9JtzyiF"
     ],
-    "name": "STS9",
-    "primary_artist": "STS9",
-    "venue_name": "The Independent",
-    "city": "San Francisco",
+    "name": "Cash Money & No Limit Tour",
+    "primary_artist": "Cash Money Tour",
+    "venue_name": "Oakland Arena",
+    "city": "Oakland",
     "state": "CA",
     "country": "US",
-    "url": "https://www.ticketweb.com/event/sts9-the-independent-tickets/14287674",
+    "url": "https://www.ticketmaster.com/cash-money-no-limit-tour-oakland-california-01-24-2027/event/1C006579A9E39B08",
     "window": "short_term",
-    "local_date": "2027-01-17",
-    "start_datetime": "2027-01-18T04:00:00+00:00",
-    "date_start": "2027-01-18T04:00:00+00:00",
-    "date_end": "2027-01-18T04:00:00+00:00",
+    "local_date": "2027-01-24",
+    "start_datetime": "2027-01-25T03:00:00+00:00",
+    "date_start": "2027-01-25T03:00:00+00:00",
+    "date_end": "2027-01-25T03:00:00+00:00",
     "multi_night": false,
     "night_count": 1,
     "score": 0.6789999999999999,
     "ai_priority": 6,
-    "ai_reason": "STS9 is known for their immersive live shows that blend electronic and jam band elements."
-  },
-  {
-    "id": "G5vYZ_4nuFzmg",
-    "ids": [
-      "G5vYZ_4nuFzmg"
-    ],
-    "name": "Grahame Lesh & Friends",
-    "primary_artist": "Grahame Lesh",
-    "venue_name": "Bill Graham Civic Auditorium",
-    "city": "San Francisco",
-    "state": "CA",
-    "country": "US",
-    "url": "https://www.ticketmaster.com/grahame-lesh-friends-san-francisco-california-02-06-2027/event/1C00655A8D238BB5",
-    "window": "short_term",
-    "local_date": "2027-02-06",
-    "start_datetime": "2027-02-07T03:30:00+00:00",
-    "date_start": "2027-02-07T03:30:00+00:00",
-    "date_end": "2027-02-07T03:30:00+00:00",
-    "multi_night": false,
-    "night_count": 1,
-    "score": 0.6669999999999999,
-    "ai_priority": 6,
-    "ai_reason": "Grahame Lesh's performance is likely to attract fans of the jam band scene."
+    "ai_reason": "Cash Money & No Limit Tour brings together iconic hip-hop acts, making it a significant event for rap enthusiasts."
   },
   {
     "id": "G5vYZ_fH0gQZ5",
@@ -342,8 +181,8 @@
     "multi_night": false,
     "night_count": 1,
     "score": 0.664,
-    "ai_priority": 6,
-    "ai_reason": "CHVRCHES' upcoming show is highly anticipated due to their strong fanbase and energetic performances."
+    "ai_priority": 5,
+    "ai_reason": "CHVRCHES' live performance is known for its electrifying energy, making this show a highlight for electronic music fans."
   },
   {
     "id": "G5vYZ_KNr5HpR",
@@ -366,49 +205,210 @@
     "multi_night": true,
     "night_count": 2,
     "score": 0.664,
-    "ai_priority": 6,
-    "ai_reason": "Michael Shannon's tribute to R.E.M. adds a unique twist for fans of classic rock."
+    "ai_priority": 5,
+    "ai_reason": "Michael Shannon & Jason Narducy's tribute to R.E.M.'s 'Document' offers a fresh take on a classic album."
   },
   {
-    "id": "G5vYZ_9rDEqvq",
+    "id": "G5vYZ_K0kD1GQ",
     "ids": [
-      "G5vYZ_9rDEqvq"
+      "G5vYZ_K0kD1GQ"
     ],
-    "name": "An Evening with Mike Gordon",
-    "primary_artist": "Mike Gordon",
-    "venue_name": "The Fillmore",
-    "city": "San Francisco",
+    "name": "Dark Star Orchestra - 2/12",
+    "primary_artist": "Dark Star Orchestra",
+    "venue_name": "Fox Theater - Oakland",
+    "city": "Oakland",
     "state": "CA",
     "country": "US",
-    "url": "https://www.ticketmaster.com/an-evening-with-mike-gordon-san-francisco-california-02-17-2027/event/1C006577BB9DD05D",
+    "url": "https://www.ticketmaster.com/dark-star-orchestra-212-oakland-california-02-12-2027/event/1C00653906ECA31A",
     "window": "short_term",
-    "local_date": "2027-02-17",
-    "start_datetime": "2027-02-18T04:00:00+00:00",
-    "date_start": "2027-02-18T04:00:00+00:00",
-    "date_end": "2027-02-18T04:00:00+00:00",
+    "local_date": "2027-02-12",
+    "start_datetime": "2027-02-13T03:30:00+00:00",
+    "date_start": "2027-02-13T03:30:00+00:00",
+    "date_end": "2027-02-13T03:30:00+00:00",
     "multi_night": false,
     "night_count": 1,
     "score": 0.664,
-    "ai_priority": 6,
-    "ai_reason": "Mike Gordon's solo performance will appeal to fans of Phish and jam music."
+    "ai_priority": 5,
+    "ai_reason": "Dark Star Orchestra's tribute to the Grateful Dead is a nostalgic experience for fans of classic rock."
   },
   {
-    "id": "rZ7HnEZ1Afa7x7",
+    "id": "Z7r9jZ1AAe4QK",
     "ids": [
-      "rZ7HnEZ1Afa7x7"
+      "Z7r9jZ1AAe4QK"
     ],
-    "name": "Com Truise b2b Matthew Dear",
-    "primary_artist": "Com Truise",
+    "name": "AJJ",
+    "primary_artist": "AJJ",
+    "venue_name": "Great American Music Hall",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe4QK",
+    "window": "short_term",
+    "local_date": "2027-02-04",
+    "start_datetime": "2027-02-05T04:00:00+00:00",
+    "date_start": "2027-02-05T04:00:00+00:00",
+    "date_end": "2027-02-05T04:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.652,
+    "ai_priority": 5,
+    "ai_reason": "AJJ's punk-folk sound and engaging live performances make them a compelling act to see."
+  },
+  {
+    "id": "G5vYZ_4hUd3wh",
+    "ids": [
+      "G5vYZ_4hUd3wh"
+    ],
+    "name": "Greensky Bluegrass",
+    "primary_artist": "Greensky Bluegrass",
+    "venue_name": "Fox Theater - Oakland",
+    "city": "Oakland",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/greensky-bluegrass-oakland-california-01-16-2027/event/1C006556F60D2C9B",
+    "window": "short_term",
+    "local_date": "2027-01-16",
+    "start_datetime": "2027-01-17T03:30:00+00:00",
+    "date_start": "2027-01-17T03:30:00+00:00",
+    "date_end": "2027-01-17T03:30:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.634,
+    "ai_priority": 5,
+    "ai_reason": "Greensky Bluegrass brings a unique blend of bluegrass and rock, appealing to a diverse audience."
+  },
+  {
+    "id": "G5vYZ_4lDDT0j",
+    "ids": [
+      "G5vYZ_4lDDT0j"
+    ],
+    "name": "Sullivan King (18+)",
+    "primary_artist": "Sullivan King",
+    "venue_name": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/sullivan-king-18-san-francisco-california-02-27-2027/event/1C00655AFBEFF91C",
+    "window": "short_term",
+    "local_date": "2027-02-27",
+    "start_datetime": "2027-02-28T03:00:00+00:00",
+    "date_start": "2027-02-28T03:00:00+00:00",
+    "date_end": "2027-02-28T03:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.622,
+    "ai_priority": 5,
+    "ai_reason": "Sullivan King's show promises a high-energy experience for fans of electronic and heavy music."
+  },
+  {
+    "id": "G5vYZ_CUC0Jxp",
+    "ids": [
+      "G5vYZ_CUC0Jxp"
+    ],
+    "name": "Jesse Cook: Forever Live Tour ",
+    "primary_artist": "Jesse Cook",
+    "venue_name": "Palace of Fine Arts",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketmaster.com/jesse-cook-forever-live-tour-san-francisco-california-01-17-2027/event/1C0064ED8E926896",
+    "window": "short_term",
+    "local_date": "2027-01-17",
+    "start_datetime": "2027-01-18T03:30:00+00:00",
+    "date_start": "2027-01-18T03:30:00+00:00",
+    "date_end": "2027-01-18T03:30:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.6849999999999999,
+    "ai_priority": null,
+    "ai_reason": null
+  },
+  {
+    "id": "rZ7HnEZ1Af8tPf",
+    "ids": [
+      "rZ7HnEZ1Af8tPf"
+    ],
+    "name": "mayday mae!",
+    "primary_artist": "mayday mae!",
     "venue_name": "The Independent",
     "city": "San Francisco",
     "state": "CA",
     "country": "US",
-    "url": "https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-the-independent-tickets/14244884",
+    "url": "https://www.ticketweb.com/event/mayday-mae-the-independent-tickets/14429954",
     "window": "short_term",
-    "local_date": "2027-01-08",
-    "start_datetime": "2027-01-09T05:00:00+00:00",
-    "date_start": "2027-01-09T05:00:00+00:00",
-    "date_end": "2027-01-09T05:00:00+00:00",
+    "local_date": "2027-01-14",
+    "start_datetime": "2027-01-15T04:00:00+00:00",
+    "date_start": "2027-01-15T04:00:00+00:00",
+    "date_end": "2027-01-15T04:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.6789999999999999,
+    "ai_priority": null,
+    "ai_reason": null
+  },
+  {
+    "id": "rZ7HnEZ1AfGMjV",
+    "ids": [
+      "rZ7HnEZ1AfGMjV"
+    ],
+    "name": "Sister Nancy & the Steady Rock Band",
+    "primary_artist": "Sister Nancy",
+    "venue_name": "The Independent",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketweb.com/event/sister-nancy-the-steady-the-independent-tickets/14337734",
+    "window": "short_term",
+    "local_date": "2027-01-15",
+    "start_datetime": "2027-01-16T05:00:00+00:00",
+    "date_start": "2027-01-16T05:00:00+00:00",
+    "date_end": "2027-01-16T05:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.6789999999999999,
+    "ai_priority": null,
+    "ai_reason": null
+  },
+  {
+    "id": "rZ7HnEZ1AfuUp7",
+    "ids": [
+      "rZ7HnEZ1AfuUp7"
+    ],
+    "name": "Taper's Choice",
+    "primary_artist": "Taper's Choice",
+    "venue_name": "The Independent",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketweb.com/event/tapers-choice-the-independent-tickets/14376584",
+    "window": "short_term",
+    "local_date": "2027-01-16",
+    "start_datetime": "2027-01-17T05:00:00+00:00",
+    "date_start": "2027-01-17T05:00:00+00:00",
+    "date_end": "2027-01-17T05:00:00+00:00",
+    "multi_night": false,
+    "night_count": 1,
+    "score": 0.6789999999999999,
+    "ai_priority": null,
+    "ai_reason": null
+  },
+  {
+    "id": "rZ7HnEZ1Af16_V",
+    "ids": [
+      "rZ7HnEZ1Af16_V"
+    ],
+    "name": "STS9",
+    "primary_artist": "STS9",
+    "venue_name": "The Independent",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "url": "https://www.ticketweb.com/event/sts9-the-independent-tickets/14287674",
+    "window": "short_term",
+    "local_date": "2027-01-17",
+    "start_datetime": "2027-01-18T04:00:00+00:00",
+    "date_start": "2027-01-18T04:00:00+00:00",
+    "date_end": "2027-01-18T04:00:00+00:00",
     "multi_night": false,
     "night_count": 1,
     "score": 0.6789999999999999,
